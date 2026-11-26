@@ -439,7 +439,7 @@
       const from = clampLevel(start);
       const to = clampLevel(end);
       if (to <= from) return 0;
-      return triangular(to) - triangular(from - 1);
+      return triangular(to - 1) - triangular(from - 1);
     }
 
     function triangular(level) {
@@ -636,3 +636,4 @@
   </script>
 </body>
 </html>
+
